@@ -1,78 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rvk Cardona</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mediaqueries.css">
-    <script src="script.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rvk Cardona | Clinical Research Project Coordinator</title>
+<meta name="description" content="Rvk Cardona is a Clinical Research Project Coordinator with an M.S. in Biomedical Science from UC Riverside.">
+<link rel="icon" href="assets/pochacco.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-    <nav id="desktop-nav">       
-        <a href="index.html" class="logo-img">
-            <img src="./assets/pochacco.png" alt="Home" />
-        </a>
-        <div>
-            <ul class="nav-links">
-                <li><a href="about.html">about</a></li>
-                <li><a href="experience.html">experience</a></li>
-                <li><a href="research.html">research</a></li>
-            </ul>
-        </div>
-    </nav> 
-<nav id="hamburger-nav">
-  <div class="hamburger-icon" onclick="toggleMenu()">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-
-  <div class="logo-img">
-    <a href="index.html">
-      <img src="./assets/pochacco.png" alt="Home" />
-    </a>
-  </div>
-
-
-  <div class="menu-links">
-    <ul>
-      <li><a href="about.html" onclick="toggleMenu()">about</a></li>
-      <li><a href="experience.html" onclick="toggleMenu()">experience</a></li>
-      <li><a href="research.html" onclick="toggleMenu()">research</a></li>
-    </ul>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><img src="assets/pochacco.png" alt="" width="42" height="42"><span>Rvk Cardona</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+<nav id="nav" aria-label="Primary"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="experience.html">Experience</a></li><li><a href="research.html">Research</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<div>
+<h1>Hi, I'm Rvk Cardona.</h1>
+<p class="pron">/ar-vēēk/, or Kenny</p>
+<p class="lead">I'm a Clinical Research Coordinator with a background in neuroscience research and data analysis. My interest in research comes from a curiosity about the mechanisms underlying disease, and the potential for scientific discoveries to improve patient care. I value the opportunity to contribute to research that advances our understanding of disease, informs new approaches to treatment, and ultimately makes a meaningful difference in people's lives.</p>
+<dl class="now">
+<div><dt>Currently</dt><dd>Clinical Research Project Coordinator<small>K. Kay Durairaj, M.D., A Medical Corp., Pasadena, CA</small></dd></div>
+<div><dt>Education</dt><dd>M.S. Biomedical Science, UC Riverside<small>Graduated June 2025</small></dd></div>
+</dl>
+<div class="btns">
+<a class="btn primary" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
+<a class="btn" href="#contact">Contact me</a>
+<a class="btn" href="https://www.linkedin.com/in/rvkcardona/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/kwakkle" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</div>
+<nav class="explore" aria-label="Explore the site">
+<h2>Explore</h2>
+<ul>
+<li><a href="about.html"><b>About</b><span>Education, skills, and what I'm into outside of work</span></a></li>
+<li><a href="experience.html"><b>Experience</b><span>Clinical research coordination and lab roles</span></a></li>
+<li><a href="research.html"><b>Research</b><span>Sequence learning in a mouse model of Fragile X Syndrome</span></a></li>
+<li><a href="#contact"><b>Contact</b><span>Email, LinkedIn, GitHub, and my resume</span></a></li>
+</ul>
 </nav>
-    <section id="profile">
-        <div class="section__text">
-            <h1 class="title">
-                Hello, I’m Rvk. <br />
-            <span style="color:#7D9F7B;">Graduate Student at UC Riverside.</span>
-            </h1>
-            <p class="section__text__p1">
-            I recently completed my <strong>M.S. in Biomedical Sciences</strong> at <span style="color:#7D9F7B;"><strong>UC Riverside</strong></span>. <br><br>
-
-            I specialize in <strong>data analysis</strong> and <strong>computational neuroscience</strong>, developing <strong>MATLAB</strong> workflows for processing neural data, implementing <strong>sensory filtering</strong> analyses, and generating visualizations for research publications. <br><br>
-
-            I am passionate about using <strong>quantitative</strong> and <strong>computational tools</strong> to drive insights in biomedical research and am actively seeking opportunities.
-            <div class="btn-container">
-            <button class="btn btn-primary" onclick="window.location.href='mailto:rvkcardona@gmail.com'">Contact me</button>
-            <button class="btn btn-secondary" onclick="window.open('./assets/resume.pdf')">Download CV</button>
-            <button class="btn btn-icon" onclick="location.href='https://www.linkedin.com/in/rvkcardona/'">
-                <img src="./assets/linkedin.png" alt="LinkedIn" />
-            </button>
-            <button class="btn btn-icon" onclick="location.href='https://github.com/kwakkle'">
-                <img src="./assets/githubimg.png" alt="GitHub" />
-            </button>
-        </div>
-        </div>
-    </section>
-    <div class="logo-center">
-        <img src="./assets/pochacco.png" alt="logo" />
-    </div>
-    <footer>
-        <p>Copyright &#169; 2024 Rvk Cardona. All Rights Reserved.</p>
-    </footer>
+</div>
+</section>
+</main>
+<footer id="contact" class="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p>I'm always open to connecting with others in clinical research, neuroscience, and related fields. Whether it's discussing research opportunities, sharing ideas, or simply connecting with fellow researchers, I'd love to hear from you. Feel free to reach out by email.</p>
+<div class="btns">
+<a class="btn primary" href="mailto:rvkcardona@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/rvkcardona/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/kwakkle" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+</div>
+<p class="fine"><img src="assets/pochacco.png" alt="" width="28" height="28">&copy; 2026 Rvk Cardona</p>
+</div>
+</footer>
 </body>
 </html>

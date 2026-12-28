@@ -1,80 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rvk Cardona</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mediaqueries.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Rvk Cardona</title>
+<meta name="description" content="Sequence learning and cortical activity in a mouse model of Fragile X Syndrome, presented at SfN 2025.">
+<link rel="icon" href="assets/pochacco.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-    <nav id="desktop-nav">       
-        <a href="index.html" class="logo-img">
-            <img src="./assets/pochacco.png" alt="Home" />
-        </a>
-        <div>
-            <ul class="nav-links">
-                <li><a href="about.html">about</a></li>
-                <li><a href="experience.html">experience</a></li>
-                <li><a href="research.html">research</a></li>
-            </ul>
-        </div>
-    </nav> 
-<nav id="hamburger-nav">
-  <div class="hamburger-icon" onclick="toggleMenu()">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-
-  <div class="logo-img">
-    <a href="index.html">
-      <img src="./assets/pochacco.png" alt="Home" />
-    </a>
-  </div>
-
-
-  <div class="menu-links">
-    <ul>
-      <li><a href="about.html" onclick="toggleMenu()">about</a></li>
-      <li><a href="experience.html" onclick="toggleMenu()">experience</a></li>
-      <li><a href="research.html" onclick="toggleMenu()">research</a></li>
-    </ul>
-  </div>
-</nav>
-    
-<section id="research">
-  <h1 class="about-title">research</h1>
-
-  <div class="research-content">
-    <h2 class="research-project-title">Sequence Learning and Cortical Modulation in a Mouse Model of Fragile X Syndrome</h2>
-    <p class="research-authors">Sanya Puri, Rvk Cardona, Kat Park, Dominic Garcia, and Edward Zagha</p>
-    <hr class="research-divider" />
-
-    <p class="research-description">
-      This project explores how the brain learns and responds to repeated sensory patterns, a process disrupted in Fragile X Syndrome (FXS). 
-      Using a whisker-based task and widefield calcium imaging, we compare behavioral and neural activity in wild-type and FMR1 knockout mice 
-      to uncover how sensory and frontal cortex dynamics contribute to sequence learning deficits in FXS.
-    </p>
-
-        <div class="research-buttons">
-            <a href="https://raw.githubusercontent.com/kwakkle/MCSB-Poster/refs/heads/main/poster/Cardona_FXS_SequenceLearning_Poster.png" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Poster</a>
-            <a href="https://github.com/kwakkle/MCSB-Poster" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Code</a>
-        </div>
-        <div class="research-images-grid">
-            <img src="./assets/mouse_research_image.png" alt="Mouse Research Diagram" class="research-img" />
-            <img src="./assets/fmr1_model.png" alt="FMR1 Model Diagram" class="research-img" />
-        </div>
-
-  </div>
-
-  <!-- Your diagram/images can stay below here -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><img src="assets/pochacco.png" alt="" width="42" height="42"><span>Rvk Cardona</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+<nav id="nav" aria-label="Primary"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="experience.html">Experience</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<div class="page-head">
+<h1>Research</h1>
+<p class="lead">My graduate research in the Zagha Lab studied how the brain learns and responds to repeated sensory patterns, using a mouse model of Fragile X Syndrome.</p>
+</div>
+<article class="project">
+<h2>Activities of sensory and frontal cortices in sequence learning in Wild Type and Fmr1 KO mice</h2>
+<p class="authors">Cardona, R., Puri, S., Park, K., Garcia, D., &amp; Zagha, E.</p>
+<p class="venue">Presented at Society for Neuroscience 2025, San Diego, November 2025</p>
+<p>Sequence learning, the ability to learn and predict repeated sensory patterns, is disrupted in Fragile X Syndrome (FXS). Using a whisker-based task and widefield calcium imaging, we compared behavior and neural activity in wild-type and Fmr1 knockout mice to understand how sensory and frontal cortex dynamics contribute to sequence learning deficits in FXS.</p>
+<div class="facts">
+<div><b>Method</b><span>Widefield calcium imaging with a whisker-based behavioral task</span></div>
+<div><b>Scale</b><span>Calcium imaging and behavioral data from 60+ subjects</span></div>
+<div><b>My role</b><span>MATLAB pipelines to clean, normalize, and structure the data; ANOVA and t-tests</span></div>
+</div>
+<div class="btns">
+<a class="btn primary" href="https://raw.githubusercontent.com/kwakkle/sfn2025_sequence_learning/main/SfN_Poster_2025_-_Rvk_Cardona.png" target="_blank" rel="noopener noreferrer">View poster</a>
+<a class="btn" href="https://github.com/kwakkle/sfn2025_sequence_learning" target="_blank" rel="noopener noreferrer">View code on GitHub</a>
+</div>
+<div class="figs">
+<figure><img src="assets/mouse_research_image.png" alt="Trial timeline and the ABCD and DCBA whisker stimulus sequences" loading="lazy"><figcaption>Task design: trial timeline and the ABCD and DCBA stimulus sequences</figcaption></figure>
+<figure><img src="assets/fmr1_model.png" alt="Flow diagram of sensory encoding, frontal cortex, and motor output in FMR1 KO mice" loading="lazy"><figcaption>Model diagram for FMR1 KO mice</figcaption></figure>
+</div>
+</article>
+<section class="section">
+<h2>Research interests</h2>
+<hr class="rule">
+<ul class="tags"><li>Neuroscience &amp; Neurobiology</li><li>Neuropsychiatric and Neurodevelopmental Disorders</li><li>Clinical &amp; Translational Research</li><li>Clinical Trial Design &amp; Outcomes</li><li>Statistical Modeling &amp; Clinical Data Analysis</li><li>Machine Learning Applications in Healthcare</li></ul>
 </section>
-
-
-    <footer>
-        <p>Copyright &#169; 2024 Rvk Cardona. All Rights Reserved.</p>
-    </footer>
+</div>
+</main>
+<footer id="contact" class="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p>I'm always open to connecting with others in clinical research, neuroscience, and related fields. Whether it's discussing research opportunities, sharing ideas, or simply connecting with fellow researchers, I'd love to hear from you. Feel free to reach out by email.</p>
+<div class="btns">
+<a class="btn primary" href="mailto:rvkcardona@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/rvkcardona/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/kwakkle" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+</div>
+<p class="fine"><img src="assets/pochacco.png" alt="" width="28" height="28">&copy; 2026 Rvk Cardona</p>
+</div>
+</footer>
 </body>
 </html>

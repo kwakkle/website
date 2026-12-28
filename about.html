@@ -1,87 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link href='https://fonts.googleapis.com/css?family=Heebo' rel='stylesheet'>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Rvk Cardona</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-    <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Rvk Cardona</title>
+<meta name="description" content="Education, skills, and interests of Rvk Cardona.">
+<link rel="icon" href="assets/pochacco.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-     <nav id="desktop-nav">       
-        <a href="index.html" class="logo-img">
-            <img src="./assets/pochacco.png" alt="Home" />
-        </a>
-        <div>
-            <ul class="nav-links">
-                <li><a href="about.html">about</a></li>
-                <li><a href="experience.html">experience</a></li>
-                <li><a href="research.html">research</a></li>
-            </ul>
-        </div>
-    </nav> 
-  <nav id="hamburger-nav">
-    <div class="hamburger-icon" onclick="toggleMenu()">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-
-    <div class="logo-img">
-      <a href="index.html">
-        <img src="./assets/pochacco.png" alt="Home" />
-      </a>
-    </div>
-
-
-    <div class="menu-links">
-      <ul>
-        <li><a href="about.html" onclick="toggleMenu()">about</a></li>
-        <li><a href="experience.html" onclick="toggleMenu()">experience</a></li>
-        <li><a href="research.html" onclick="toggleMenu()">research</a></li>
-      </ul>
-    </div>
-  </nav>
-
-<section id="about">
-  <h1 class="about-title">about me</h1>
-
-  <div class="about-main-container">
-    <div class="about-pic-container">
-      <img src="./assets/about-pic.png" alt="Profile picture" class="about-pic" />
-    </div>
-
-    <div class="about-text">
-      <p>
-        I’m a graduate student at UC Riverside pursuing a Master of Science in Biomedical Sciences. 
-        My academic background and research interests lie in computational neuroscience, 
-        where I apply data-driven tools to explore brain function and sensory processing.
-      </p>
-
-      <h2 class="skills-heading">technical skills</h2>
-      <ul class="skills-list">
-        <li><strong>MATLAB</strong> – Experienced in data analysis, statistical modeling, and visualization for neuroscience research.</li>
-        <li><strong>R</strong> – Strong knowledge in data manipulation, statistical tests, and visualization for biostatistics and research applications.</li>
-        <li><strong>Python</strong> – Currently learning Python to expand my data science and machine learning capabilities.</li>
-      </ul>
-    </div>
- </div>
-
-   <div class="about-bottom-blurb">
-    <p>
-      During my personal time, I enjoy playing gacha games such as
-      <span class="highlight-game">Honkai: Star Rail</span>,
-      <span class="highlight-game">Wuthering Waves</span>, and
-      <span class="highlight-game">Reverse: 1999</span>. I used to be a part of a K-pop dance
-      team called Tartan Seoul and continue to dance as a hobby! I also enjoy tech and computer builds.
-    </p>
-  </div>
-</section>
-
-<footer>
-    <p>Copyright &#169; 2024 Rvk Cardona. All Rights Reserved.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><img src="assets/pochacco.png" alt="" width="42" height="42"><span>Rvk Cardona</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+<nav id="nav" aria-label="Primary"><ul><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="experience.html">Experience</a></li><li><a href="research.html">Research</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<div class="page-head">
+<h1>About me</h1>
+<p class="lead">I'm a Clinical Research Project Coordinator based in Pasadena, currently working in aesthetic and regenerative medicine research. I have an academic background in neuroscience and biomedical sciences from UC Riverside, where I developed an interest in understanding the mechanisms underlying disease and the role research plays in advancing medicine. I'm particularly interested in the intersection of scientific research, clinical applications, and patient care, and I enjoy work that combines scientific inquiry, thoughtful study coordination, and data-driven research.</p>
+</div>
+<div class="section">
+<div class="edu-wrap">
+<h2>Education</h2>
+<hr class="rule">
+<ul class="edu">
+<li><h3>M.S. Biomedical Science</h3><p>University of California, Riverside<br>Sept 2024 to June 2025, GPA 3.94</p></li>
+<li><h3>B.S. Neuroscience, Minor in Psychology</h3><p>University of California, Riverside<br>Sept 2019 to June 2023</p></li>
+<li><h3>A.A. Liberal Arts &amp; Sciences</h3><p>College of the Canyons, Social Sciences emphasis<br>Aug 2017 to June 2019, concurrent with high school at Academy of the Canyons</p></li>
+</ul>
+</div>
+</div>
+<div class="section feature">
+<div class="carousel" role="region" aria-roledescription="carousel" aria-label="Photos of me" tabindex="0">
+<ul class="track">
+<!-- To use your photos, replace each <div class="ph"> with: <img src="assets/about-1.jpg" alt="Describe the photo"> (square photos work best) -->
+<img src="assets/about-1.jpg" alt="Describe the photo">
+<img src="assets/about-2.jpg" alt="Describe the photo">
+<img src="assets/about-3.jpg" alt="Describe the photo">
+<img src="assets/about-4.jpg" alt="Describe the photo">
+<img src="assets/about-5.jpg" alt="Describe the photo">
+</ul>
+<button class="cbtn prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="cbtn next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="dots"></div>
+</div>
+<div>
+<h2>Outside of work</h2>
+<hr class="rule">
+<dl class="hobbies">
+<div><dt>Gaming</dt><dd>I'm a fan of gacha games, with Honkai: Star Rail, Genshin Impact, and Zenless Zone Zero among my favorites.</dd></div>
+<div><dt>K-pop &amp; Dance</dt><dd>I listen heavily to K-pop and previously danced with Tartan Seoul, a K-pop dance team. I still enjoy learning choreography and dancing as a hobby.</dd></div>
+<div><dt>Technology &amp; Innovation</dt><dd>I'm always interested in emerging technology, new gadgets, and innovations that make everyday life easier, smarter, or more convenient!</dd></div>
+</dl>
+</div>
+</div>
+</div>
+</main>
+<footer id="contact" class="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p>I'm always open to connecting with others in clinical research, neuroscience, and related fields. Whether it's discussing research opportunities, sharing ideas, or simply connecting with fellow researchers, I'd love to hear from you. Feel free to reach out by email.</p>
+<div class="btns">
+<a class="btn primary" href="mailto:rvkcardona@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/rvkcardona/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/kwakkle" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+</div>
+<p class="fine"><img src="assets/pochacco.png" alt="" width="28" height="28">&copy; 2026 Rvk Cardona</p>
+</div>
 </footer>
 </body>
 </html>
